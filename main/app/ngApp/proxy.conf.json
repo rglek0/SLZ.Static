@@ -1,0 +1,14 @@
+{
+  "/api": {
+    "target": "https://localhost:7100",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  },
+  "/main/**": {
+    "target": "https://localhost:7100",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
